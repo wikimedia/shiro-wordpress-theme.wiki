@@ -5,6 +5,15 @@ This repo manages the development code and work for the WordPress theme - known 
 
 ## Basic information
 
+# Usage
+
+## Wikimedia Foundation website
+
+## Shiro theme
+
+## Content creation and editing
+
 # Documentation
 
 # Processes
+
