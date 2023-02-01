@@ -20,22 +20,67 @@ Individual blocks available for use as solo or combined design elements.
 Individual blocks created specifically for use by the Wikimedia Foundation organization websites initiative. Locatable under the "Wikimedia" section of the "Blocks" tab.
 
 #### Accordion
+Use the "Accordion" effect to hide/display blocks of text using Headers.
+
+![Screenshot 2023-02-01 at 3 36 26 PM](https://user-images.githubusercontent.com/674625/216192091-6a31a6e3-2b12-4763-ac54-518ced57e723.png)
 
 #### Banner
 
+Horizontal banner design with header, text, image (with option to select an image filter color), and button. Available in these design styles:
+* Light
+* Gray
+* Dark
+* Blue - Faded
+* Blue - Vibrant
+* Red - Faded
+* Red - Vibrant
+* Yellow - Faded
+* Yellow - Vibrant
+* Donate
+
+![Screenshot 2023-02-01 at 3 41 05 PM](https://user-images.githubusercontent.com/674625/216192683-ed58d967-62cd-4641-8aa1-e58162e232f3.png)
+
 #### Blog list
+
+Standard display of list of entries to News/Blog section of website without any column or related formatting that appears in the "Blog list" pattern.
+
+![Screenshot 2023-02-01 at 3 42 19 PM](https://user-images.githubusercontent.com/674625/216192825-4b0d421d-6170-4071-beec-f532ab0153b0.png)
 
 #### Card
 
+Vertical banner displaying image and text with hover card design and more information link.›
+![Screenshot 2023-02-01 at 3 43 21 PM](https://user-images.githubusercontent.com/674625/216192993-b71d6738-0319-4a3e-aa3f-40e504e42cdb.png)
+
 #### Collapsible text
+
+Hide/display blocks of text using "Read more" / "Read less" customizable links.
+
+![Screenshot 2023-02-01 at 3 38 57 PM](https://user-images.githubusercontent.com/674625/216192423-18148c43-0102-4c75-9eb7-d38291708111.png)
 
 #### Contact
 
+Block with setup for displaying basic contact information.
+
+![Screenshot 2023-02-01 at 3 44 15 PM](https://user-images.githubusercontent.com/674625/216193208-0c61b626-7552-4762-a93f-255801ec978a.png)
+
 #### Double heading
+Header with rotating secondary heading that can rotate matching translations (which must be entered for each usage).
+
+![Screenshot 2023-02-01 at 3 44 32 PM](https://user-images.githubusercontent.com/674625/216193243-802864d3-c627-4c23-86da-898e6f5f164d.png)
 
 #### External link
+External header link with description text.
+
+![Screenshot 2023-02-01 at 3 45 24 PM](https://user-images.githubusercontent.com/674625/216193356-ba0e1a4b-57bb-4af9-9fb1-d7ce185eb8a4.png)
 
 #### Home hero
+Large horizontally scrolling and clickable header image used on homepage. Use of clickable link and scrolling animation are optional and can be disabled.
+
+Images should be 14112x1512 pixels in dimension and total file size should be under 1MB. Site supports SVG for easier use of vector images.
+
+Heading color can be set to other colors in the Wikimedia Foundation Design Guide color palette.
+
+![Screenshot 2023-02-01 at 3 48 47 PM](https://user-images.githubusercontent.com/674625/216193769-c918b452-c8c7-47cc-9551-2ef2cb2eb76f.png)
 
 #### Inline Languages
 
@@ -72,8 +117,12 @@ Individual blocks created specifically for use by the Wikimedia Foundation organ
 #### Responsive Visualization Container
 Found under the "Widgets" section and used to support responsive display of Vega Lite graphs. See the [Vega Lite documentation site](https://vega.github.io/vega-lite/) for more specifics on coding this block.
 
+<img width="300" src="https://user-images.githubusercontent.com/674625/216191894-a8189b66-8f98-456a-85bb-99dec98289d9.png">
+
 #### Data Visualization
 Found under the "Widgets" section and used to support standard display of Vega Lite graphs. See the [Vega Lite documentation site](https://vega.github.io/vega-lite/) for more specifics on coding this block.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216191932-0774b557-3a1a-4588-8f7a-86f34d12577d.png">
 
 ### Standard blocks
 
