@@ -1,1 +1,1 @@
-# The basics
+See the theme's [Readme](https://github.com/wikimedia/shiro-wordpress-theme#readme) file for theme specific technical information and the [WordPress.com guide on installing themes](https://wordpress.com/support/themes/uploading-setting-up-custom-themes/) for more information on installing this theme and initial setup steps.
