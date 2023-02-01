@@ -7,5 +7,5 @@ Designs must be compatible with the [block editor](Block-editor) system and when
 
 Additionally, any requests for content designs should be [discussed with the organization websites team](Contacting-the-team) BEFORE design work begins.
 
-## Key players
+# Key players
 All content developed for the website must be approved by the Foundation's Brand Studio team within the Communications department in consultation with the Product Design team within the Product department. You can [contact them](Contacting-the-team) to initiate a request for new or modified content on an organization website.
