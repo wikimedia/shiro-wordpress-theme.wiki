@@ -113,12 +113,24 @@ Locatable under the "Design" section of the "Blocks" tab.
 Blocks generally made using multiple individual blocks and available for use across the site. Note that when you change a Reusable block and save as that Reusable block, it will update everywhere that block is in use.
 
 #### Home page - stats
+Duplicate of "Tweet this columns" pattern which could be used to display same set of "Tweet this" blocks with same content in multiple places.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216191174-431dcda6-1e5b-4502-b3d4-ec52a711cd0f.png">
 
 #### Homepage notice
+Information box designed to display urgent/important information on top of homepage.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216191239-382f8e4c-c43b-474c-866b-9eb2c1c9f5bd.png">
 
 #### Communication Module
+Blocks used for Communications/Connect area of each page - setup to update across all pages where this reusable block is displayed.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216191389-0c617b62-553b-42f7-8184-ad060742ff45.png">
 
 #### Support Module
+Blocks used for Support/Donate area of each page - setup to update across all pages where this reusable block is displayed.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216191572-ddab133e-1a1e-45be-8643-ac383608c233.png">
 
 ## Patterns
 
