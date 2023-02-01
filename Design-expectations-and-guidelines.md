@@ -8,11 +8,13 @@ Additionally, any requests for content designs should be [discussed with the org
 ## Block editor compatability
 Designs must be compatible with the [block editor](Block-editor) system and whenever possible use [existing blocks](Block-editor#available-blocks). Requests for new blocks will require providing funding and should also include use cases for future content.
 
-## Size and load times
+## Consider size and load times
 Any new designs should be tested for size and load time considerations ([GTmetrix](https://gtmetrix.com/) is good resource for this) to avoid burdening end-users in places with slower or more expensive internet usage.
 
-## Media embedding
+## Avoid media embedding
 Embedding media or other content from non-Wikimedia sites should be avoided whenever possible. Instead, available blocks (such as the built-in [media blocks](Block-editor#media-blocks) should be used instead with the media file uploaded locally to the site using that media file.
+
+This is to avoid cross-site [security](Security) vulnerabilities.
 
 # Key players
 All content developed for the website must be approved by the Foundation's Brand Studio team within the Communications department in consultation with the Product Design team within the Product department. You can [contact them](Contacting-the-team) to initiate a request for new or modified content on an organization website.
