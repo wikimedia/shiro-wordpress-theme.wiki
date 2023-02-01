@@ -77,33 +77,32 @@ Found under the "Widgets" section and used to support standard display of Vega L
 
 ### Standard blocks
 
-While standard blocks can be disabled, most have been left enabled including:
+While standard blocks can be disabled (and will be if not compatible or configured yet to work with Shiro's design), most have been left enabled including:
 
 #### Text blocks
-* Paragraph
-* Heading
-* List
-* Quote
-* Classic
-* Table
+* [Paragraph](https://wordpress.com/support/wordpress-editor/blocks/paragraph-block/)
+* [Heading](https://wordpress.com/support/wordpress-editor/blocks/heading-block/)
+* [List](https://wordpress.com/support/wordpress-editor/blocks/list-block/)
+* [Quote](https://wordpress.com/support/wordpress-editor/blocks/quote-block/)
+* [Classic](https://wordpress.com/support/wordpress-editor/blocks/classic-block/)
+* [Table](https://wordpress.com/support/wordpress-editor/blocks/table-block/)
 
 #### Media blocks
-* Image
-* Audio
-* File
-* Video
+Should be utilized for media files rather than embed blocks.
+
+* [Image](https://wordpress.com/support/wordpress-editor/blocks/image-block/)
+* [Audio](https://wordpress.com/support/wordpress-editor/blocks/audio-block/)
+* [File](https://wordpress.com/support/wordpress-editor/blocks/file-block/)
+* [Video](https://wordpress.com/support/wordpress-editor/blocks/video-block/)
 
 #### Design blocks
-* Buttons
-* Columns
-* Groups
-* Row
-* Stack
-* Separator
-* Spacer
-
-#### Widget blocks
-* Latest posts
+* [Buttons](https://wordpress.com/support/wordpress-editor/blocks/buttons-block/)
+* [Columns](https://wordpress.com/support/wordpress-editor/blocks/columns-block/)
+* [Groups](https://wordpress.com/support/wordpress-editor/blocks/group-block/)
+* [Row](https://wordpress.com/support/wordpress-editor/blocks/row-block/)
+* [Stack](https://wordpress.com/support/wordpress-editor/blocks/row-block/)
+* [Separator](https://wordpress.com/support/wordpress-editor/blocks/separator-block/)
+* [Spacer](https://wordpress.com/support/wordpress-editor/blocks/spacer-block/)
 
 ## Reusable blocks
 
