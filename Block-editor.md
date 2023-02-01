@@ -16,8 +16,8 @@ Below are the blocks already available within the Shiro theme. To request an add
 
 Individual blocks available for use as solo or combined design elements.
 
-###
-Individual blocks creating specifically for use by the Wikimedia Foundation organization websites initiative.
+### Wikimedia
+Individual blocks created specifically for use by the Wikimedia Foundation organization websites initiative. Locatable under the "Wikimedia" section of the "Blocks" tab.
 
 #### Accordion
 
@@ -80,6 +80,8 @@ Found under the "Widgets" section and used to support standard display of Vega L
 While standard blocks can be disabled (and will be if not compatible or configured yet to work with Shiro's design), most have been left enabled including:
 
 #### Text blocks
+Locatable under the "Text" section of the "Blocks" tab.
+
 * [Paragraph](https://wordpress.com/support/wordpress-editor/blocks/paragraph-block/)
 * [Heading](https://wordpress.com/support/wordpress-editor/blocks/heading-block/)
 * [List](https://wordpress.com/support/wordpress-editor/blocks/list-block/)
@@ -88,7 +90,7 @@ While standard blocks can be disabled (and will be if not compatible or configur
 * [Table](https://wordpress.com/support/wordpress-editor/blocks/table-block/)
 
 #### Media blocks
-Should be utilized for media files rather than embed blocks.
+Should be utilized for media files rather than embed blocks. Locatable under the "Media" section of the "Blocks" tab.
 
 * [Image](https://wordpress.com/support/wordpress-editor/blocks/image-block/)
 * [Audio](https://wordpress.com/support/wordpress-editor/blocks/audio-block/)
@@ -96,6 +98,8 @@ Should be utilized for media files rather than embed blocks.
 * [Video](https://wordpress.com/support/wordpress-editor/blocks/video-block/)
 
 #### Design blocks
+Locatable under the "Design" section of the "Blocks" tab.
+
 * [Buttons](https://wordpress.com/support/wordpress-editor/blocks/buttons-block/)
 * [Columns](https://wordpress.com/support/wordpress-editor/blocks/columns-block/)
 * [Groups](https://wordpress.com/support/wordpress-editor/blocks/group-block/)
@@ -122,6 +126,8 @@ Groups of individual blocks and reusable blocks intended to help ease usage of c
 
 ### Wikimedia
 
+Locatable when selecting "Wikimedia" from dropdown menu under "Patterns" tab.
+
 #### Numbered fact columns
 
 #### Tweet this columns
@@ -136,18 +142,34 @@ Groups of individual blocks and reusable blocks intended to help ease usage of c
 
 ### Wikimedia templates
 
+Locatable when selecting "Wikimedia templates " from dropdown menu under "Patterns" tab.
+
 #### Default Template
 
 Template for foot section of a standard page.
 
-<img src="https://user-images.githubusercontent.com/674625/216174646-b0191578-8820-4140-8f8a-064dd1dfbefc.png" width="300">
+<img width="300" src="https://user-images.githubusercontent.com/674625/216174646-b0191578-8820-4140-8f8a-064dd1dfbefc.png">
 
 #### Landing page template
 
 Template for default landing page design.
 
+<img width="300" src="https://user-images.githubusercontent.com/674625/216187355-cba4b1a2-4417-4322-a6e4-6a13972cffb4.png">
+
 #### List page template
+
+Template for setting up a page with automated left column navigation and standard footer section.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216187116-83aa56d0-3abc-497d-ab82-c4383de61ada.png">
 
 #### Report landing page template
 
+Template for report specific landing page with left column navigation and hero image header.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216186908-db2a6c7f-6ee1-49c4-98f4-6287ac3ad53e.png">
+
 #### Report section page template
+
+Template for setting up a page with automated left column navigation - generally for use on report pages.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216186720-52fe281b-0496-4251-b0b4-3bb3fac0c3ae.png">
