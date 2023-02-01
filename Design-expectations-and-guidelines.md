@@ -14,7 +14,7 @@ Any new designs should be tested for size and load time considerations ([GTmetri
 ## Avoid media embedding
 Embedding media or other content from non-Wikimedia sites should be avoided whenever possible. Instead, available blocks (such as the built-in [media blocks](Block-editor#media-blocks) should be used instead with the media file uploaded locally to the site using that media file.
 
-This is to avoid cross-site [security](Security) vulnerabilities.
+This is to avoid cross-site security vulnerabilities and/or unintentional sharing of user data with third-party sites.
 
 # Key players
 All content developed for the website must be approved by the Foundation's Brand Studio team within the Communications department in consultation with the Product Design team within the Product department. You can [contact them](Contacting-the-team) to initiate a request for new or modified content on an organization website.
