@@ -1,6 +1,8 @@
 # Overview
 All content written for the Wikimedia Foundation website should be written in the "organization's voice" and follow all appropriate content guidelines, including:
-* 
+* [Wikimedia Foundation Internal Messaging Guide](http://one.wikimedia.org)
+* [Inclusive Communications Guide](https://office.wikimedia.org/wiki/Inclusive_Communications_Guide)
+* [Communicating about the Wikimedia Foundation Guide](https://meta.wikimedia.org/wiki/Communications/Communicating_about_the_Wikimedia_Foundation)
 
 Additionally, any requests for content additions or content modifications should be [discussed with the organization websites team](Contacting-the-team) BEFORE work begins on actual content development.
 
