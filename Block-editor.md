@@ -140,7 +140,7 @@ Groups of individual blocks and reusable blocks intended to help ease usage of c
 #### Default Template
 
 Template for foot section of a standard page.
-![Screenshot 2023-02-01 at 2 08 53 PM](https://user-images.githubusercontent.com/674625/216174646-b0191578-8820-4140-8f8a-064dd1dfbefc.png)
+![Screenshot 2023-02-01 at 2 08 53 PM](https://user-images.githubusercontent.com/674625/216174646-b0191578-8820-4140-8f8a-064dd1dfbefc.png =250x250)
 
 #### Landing page template
 
