@@ -129,16 +129,34 @@ Groups of individual blocks and reusable blocks intended to help ease usage of c
 Locatable when selecting "Wikimedia" from dropdown menu under "Patterns" tab.
 
 #### Numbered fact columns
+Columns with multiple (4) number based headers to displays multiple facts in a responsive row with text setup.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216188198-13b0be2a-2006-4ea2-925c-b235f7a465ae.png">
 
 #### Tweet this columns
+Columns with multiple (3) "Tweet this" blocks setup.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216188560-de7eff6e-15a6-4962-86ce-bbeab07b9aa1.png">
 
 #### External link columns
+Columns setup with "External link" blocks for use in footer of pages.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216188681-689f05a9-5a9d-4035-a3e1-a41f8543e763.png">
 
 #### Cards
+Columns setup with multiple (3) "Card" blocks displaying image and text with hover card design and more information link.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216188969-e9a3247f-3381-42a7-ae9c-e60125bed1f5.png">
 
 #### Blog list section
+"Blog list" block formatted with a table design to match existing page designs.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216189273-5f767a0c-cf89-4342-9a22-d8d4e42a9fc5.png">
 
 #### Communication module
+Duplicate of "Communication Module" reusable block which is not connected to the standard reusable block setup - meaning changes to it do not impact other uses of this design element.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216189700-18586547-52b2-4939-b5c0-01403fa1c1b8.png">
 
 ### Wikimedia templates
 
