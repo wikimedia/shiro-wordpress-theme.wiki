@@ -22,11 +22,13 @@ Individual blocks created specifically for use by the Wikimedia Foundation organ
 #### Accordion
 Use the "Accordion" effect to hide/display blocks of text using Headers.
 
-![Screenshot 2023-02-01 at 3 36 26 PM](https://user-images.githubusercontent.com/674625/216192091-6a31a6e3-2b12-4763-ac54-518ced57e723.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216192091-6a31a6e3-2b12-4763-ac54-518ced57e723.png">
 
 #### Banner
 
-Horizontal banner design with header, text, image (with option to select an image filter color), and button. Available in these design styles:
+Horizontal banner design with header, text, right-justified image (with option to select an image filter color), and button.
+
+Available in these design styles:
 * Light
 * Gray
 * Dark
@@ -38,40 +40,41 @@ Horizontal banner design with header, text, image (with option to select an imag
 * Yellow - Vibrant
 * Donate
 
-![Screenshot 2023-02-01 at 3 41 05 PM](https://user-images.githubusercontent.com/674625/216192683-ed58d967-62cd-4641-8aa1-e58162e232f3.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216192683-ed58d967-62cd-4641-8aa1-e58162e232f3.png">
 
 #### Blog list
 
 Standard display of list of entries to News/Blog section of website without any column or related formatting that appears in the "Blog list" pattern.
 
-![Screenshot 2023-02-01 at 3 42 19 PM](https://user-images.githubusercontent.com/674625/216192825-4b0d421d-6170-4071-beec-f532ab0153b0.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216192825-4b0d421d-6170-4071-beec-f532ab0153b0.png">
 
 #### Card
 
-Vertical banner displaying image and text with hover card design and more information link.›
-![Screenshot 2023-02-01 at 3 43 21 PM](https://user-images.githubusercontent.com/674625/216192993-b71d6738-0319-4a3e-aa3f-40e504e42cdb.png)
+Vertical banner displaying image and text with hover card design and more information link.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216192993-b71d6738-0319-4a3e-aa3f-40e504e42cdb.png">
 
 #### Collapsible text
 
 Hide/display blocks of text using "Read more" / "Read less" customizable links.
 
-![Screenshot 2023-02-01 at 3 38 57 PM](https://user-images.githubusercontent.com/674625/216192423-18148c43-0102-4c75-9eb7-d38291708111.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216192423-18148c43-0102-4c75-9eb7-d38291708111.png">
 
 #### Contact
 
 Block with setup for displaying basic contact information.
 
-![Screenshot 2023-02-01 at 3 44 15 PM](https://user-images.githubusercontent.com/674625/216193208-0c61b626-7552-4762-a93f-255801ec978a.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216193208-0c61b626-7552-4762-a93f-255801ec978a.png">
 
 #### Double heading
 Header with rotating secondary heading that can rotate matching translations (which must be entered for each usage).
 
-![Screenshot 2023-02-01 at 3 44 32 PM](https://user-images.githubusercontent.com/674625/216193243-802864d3-c627-4c23-86da-898e6f5f164d.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216193243-802864d3-c627-4c23-86da-898e6f5f164d.png">
 
 #### External link
 External header link with description text.
 
-![Screenshot 2023-02-01 at 3 45 24 PM](https://user-images.githubusercontent.com/674625/216193356-ba0e1a4b-57bb-4af9-9fb1-d7ce185eb8a4.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216193356-ba0e1a4b-57bb-4af9-9fb1-d7ce185eb8a4.png">
 
 #### Home hero
 Large horizontally scrolling and clickable header image used on homepage. Use of clickable link and scrolling animation are optional and can be disabled.
@@ -80,39 +83,101 @@ Images should be 14112x1512 pixels in dimension and total file size should be un
 
 Heading color can be set to other colors in the Wikimedia Foundation Design Guide color palette.
 
-![Screenshot 2023-02-01 at 3 48 47 PM](https://user-images.githubusercontent.com/674625/216193769-c918b452-c8c7-47cc-9551-2ef2cb2eb76f.png)
+<img width="300" src="https://user-images.githubusercontent.com/674625/216193769-c918b452-c8c7-47cc-9551-2ef2cb2eb76f.png">
 
 #### Inline Languages
+Inline/in-page horizontal display of links to that page in other available languages.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216193976-0c704144-3fa4-4d75-814b-ee331be19dcb.png">
 
 #### Landing page hero
+Header with page title, teaser description, introduction text, and image for use on landing pages.
+
+Available in these design styles:
+* Light
+* Gray
+* Dark
+* Blue - Faded
+* Blue - Vibrant
+* Red - Faded
+* Red - Vibrant
+* Yellow - Faded
+* Yellow - Vibrant
+* Donate
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216194032-a640d226-e784-4e0a-a169-e913c26e15b4.png">
 
 #### Linked Table of Contents Columns
+Left column based table of contents with customizable links.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216194256-e990809b-6e66-458b-ac31-21a8b4dcb8ad.png">
 
 #### Mailchimp subscription form
+Subscription form compatible with Wikimedia Foundation's Mailchimp account.
 
 #### Profile List
+Display of 3 profiles selected randomly from list of profiles selected for use by that block instance.
 
 #### Profile
+Display of 1 profile selected for use by that block instance.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216195112-ef9c6942-f513-4f8c-9129-b3bdb1f8d7e4.png">
 
 #### Report landing hero
+Header with page title, teaser description, introduction text, and image for use on report landing pages. Is formatted to use left column table of contents block.
 
 #### Share article
+Twitter and Facebook share icons. Can disable either service. Link setup based on page block is placed within.
 
 #### Spotlight
+Horizontal banner design with header, text, left-justified image (with option to select an image filter color), and button.
+
+Available in these design styles:
+* Light
+* Gray
+* Dark
+* Blue - Faded
+* Blue - Vibrant
+* Red - Faded
+* Red - Vibrant
+* Yellow - Faded
+* Yellow - Vibrant
+* Donate
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216195603-9198c829-fb3c-4b37-945a-903278c193d0.png">
 
 #### Stairs
+Columns (2) and rows with overlayed banners with image, text, and link.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216195774-387fcc04-f784-4933-b286-fdda5eb121c8.png">
 
 #### Table of Contents Columns
+Left column based table of contents with links automatically generated from page's headers.
 
 #### Tweet this
+Link with Twitter icon that can be setup to Tweet text setup within block's configuration tab.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216196069-55b67644-01fd-4695-9855-6f0ca7ce36e4.png">
 
 #### Unseen Artist
+Block designed to display art, artist bio, links to artist social media profiles and interview with artist.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216196277-7fcb3fd0-2737-4a42-b281-3ff4f2315eb1.png">
 
 #### Unseen Facts Section
+Alternative method of displaying facts and page header. Designed for use in artist-based campaigns.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216196403-07d12029-9aaf-4fde-9235-9c7bb156e95a.png">
 
 #### Unseen Footer CTA
+Horizontal banner with header and text against a Blue - Faded design.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216196446-f576d101-a9a1-4d95-b08e-aa479972a828.png">
 
 #### Unseen Text Intro
+Horizontal banner with center-justified header and text against no background.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216196565-899abe1e-eecb-49a2-bca9-b1deb9ba9bc0.png">
 
 #### Responsive Visualization Container
 Found under the "Widgets" section and used to support responsive display of Vega Lite graphs. See the [Vega Lite documentation site](https://vega.github.io/vega-lite/) for more specifics on coding this block.
