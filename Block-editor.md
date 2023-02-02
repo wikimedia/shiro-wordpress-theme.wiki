@@ -69,12 +69,12 @@ Block with setup for displaying basic contact information.
 #### Double heading
 Header with rotating secondary heading that can rotate matching translations (which must be entered for each usage).
 
-<img width="300" src="https://user-images.githubusercontent.com/674625/216193243-802864d3-c627-4c23-86da-898e6f5f164d.png">
+<img src="https://user-images.githubusercontent.com/674625/216193243-802864d3-c627-4c23-86da-898e6f5f164d.png">
 
 #### External link
 External header link with description text.
 
-<img width="300" src="https://user-images.githubusercontent.com/674625/216193356-ba0e1a4b-57bb-4af9-9fb1-d7ce185eb8a4.png">
+<img src="https://user-images.githubusercontent.com/674625/216193356-ba0e1a4b-57bb-4af9-9fb1-d7ce185eb8a4.png">
 
 #### Home hero
 Large horizontally scrolling and clickable header image used on homepage. Use of clickable link and scrolling animation are optional and can be disabled.
@@ -125,7 +125,7 @@ Display of 3 profiles selected randomly from list of profiles selected for use b
 #### Profile
 Display of 1 profile selected for use by that block instance.
 
-<img width="300" src="https://user-images.githubusercontent.com/674625/216195112-ef9c6942-f513-4f8c-9129-b3bdb1f8d7e4.png">
+<img src="https://user-images.githubusercontent.com/674625/216195112-ef9c6942-f513-4f8c-9129-b3bdb1f8d7e4.png">
 
 #### Report landing hero
 Header with page title, kicker, and image for use on report landing pages. Is formatted to use left column table of contents block.
@@ -178,7 +178,7 @@ Left column based table of contents with links automatically generated from page
 #### Tweet this
 Link with Twitter icon that can be setup to Tweet text setup within block's configuration tab.
 
-<img width="300" src="https://user-images.githubusercontent.com/674625/216196069-55b67644-01fd-4695-9855-6f0ca7ce36e4.png">
+<img src="https://user-images.githubusercontent.com/674625/216196069-55b67644-01fd-4695-9855-6f0ca7ce36e4.png">
 
 #### Unseen Artist
 Block designed to display art, artist bio, links to artist social media profiles and interview with artist.
@@ -203,12 +203,12 @@ Horizontal banner with center-justified header and text against no background.
 #### Responsive Visualization Container
 Found under the "Widgets" section and used to support responsive display of Vega Lite graphs. See the [Vega Lite documentation site](https://vega.github.io/vega-lite/) for more specifics on coding this block.
 
-<img width="300" src="https://user-images.githubusercontent.com/674625/216191894-a8189b66-8f98-456a-85bb-99dec98289d9.png">
+<img src="https://user-images.githubusercontent.com/674625/216191894-a8189b66-8f98-456a-85bb-99dec98289d9.png">
 
 #### Data Visualization
 Found under the "Widgets" section and used to support standard display of Vega Lite graphs. See the [Vega Lite documentation site](https://vega.github.io/vega-lite/) for more specifics on coding this block.
 
-<img width="300" src="https://user-images.githubusercontent.com/674625/216191932-0774b557-3a1a-4588-8f7a-86f34d12577d.png">
+<img src="https://user-images.githubusercontent.com/674625/216191932-0774b557-3a1a-4588-8f7a-86f34d12577d.png">
 
 ### Standard blocks
 
