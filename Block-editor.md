@@ -115,8 +115,12 @@ Left column based table of contents with customizable links.
 #### Mailchimp subscription form
 Subscription form compatible with Wikimedia Foundation's Mailchimp account.
 
+<img width="300" src="https://user-images.githubusercontent.com/674625/216460858-9d3a154b-3a47-496a-be83-566b703a3df2.png">
+
 #### Profile List
 Display of 3 profiles selected randomly from list of profiles selected for use by that block instance.
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216461027-971034d8-7f2c-423c-bff9-f3057848746b.png">
 
 #### Profile
 Display of 1 profile selected for use by that block instance.
@@ -124,10 +128,26 @@ Display of 1 profile selected for use by that block instance.
 <img width="300" src="https://user-images.githubusercontent.com/674625/216195112-ef9c6942-f513-4f8c-9129-b3bdb1f8d7e4.png">
 
 #### Report landing hero
-Header with page title, teaser description, introduction text, and image for use on report landing pages. Is formatted to use left column table of contents block.
+Header with page title, kicker, and image for use on report landing pages. Is formatted to use left column table of contents block.
+
+Available in these design styles:
+* Light
+* Gray
+* Dark
+* Blue - Faded
+* Blue - Vibrant
+* Red - Faded
+* Red - Vibrant
+* Yellow - Faded
+* Yellow - Vibrant
+* Donate
+
+<img width="300" src="https://user-images.githubusercontent.com/674625/216461095-c9d2c68f-910e-4327-ad2e-c82965cc34b0.png">
 
 #### Share article
 Twitter and Facebook share icons. Can disable either service. Link setup based on page block is placed within.
+
+![Screenshot 2023-02-02 at 2 13 35 PM](https://user-images.githubusercontent.com/674625/216461236-a9a834f9-2c57-4041-94bf-3d1f44dd554b.png">
 
 #### Spotlight
 Horizontal banner design with header, text, left-justified image (with option to select an image filter color), and button.
@@ -153,6 +173,7 @@ Columns (2) and rows with overlayed banners with image, text, and link.
 
 #### Table of Contents Columns
 Left column based table of contents with links automatically generated from page's headers.
+<img width="300" src="https://user-images.githubusercontent.com/674625/216461332-dd651618-e863-4c02-8a32-caa19d3e2078.png">
 
 #### Tweet this
 Link with Twitter icon that can be setup to Tweet text setup within block's configuration tab.
