@@ -25,7 +25,7 @@ It was originally forked from the Reaktiv Studios starter theme and [Underscores
 
 # Processes
 * [Contacting the team](Contacting-the-team)
-** [Submitting requests and ideas](Contacting-the-team#submitting-requests-and-ideas)
+* * [Submitting requests and ideas](Contacting-the-team#submitting-requests-and-ideas)
 * [Content expectations and guidelines](Content-expectations-and-guidelines)
 * [Design expectations and guidelines](Design-expectations-and-guidelines)
 * [Translations](Translations)
