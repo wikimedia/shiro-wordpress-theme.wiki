@@ -16,10 +16,10 @@ It was originally forked from the Reaktiv Studios starter theme and [Underscores
 
 # Usage
 * [Block editor](Block-editor)
-** [Available blocks](Block-editor#available-blocks)
+* * [Available blocks](Block-editor#available-blocks)
 * [Glossary](Glossary)
 * [Installation and initial setup](Installation-and-initial-setup)
-** [README.md](https://github.com/wikimedia/shiro-wordpress-theme#readme)
+* * [README.md](https://github.com/wikimedia/shiro-wordpress-theme#readme)
 * [Logging in](Logging-in)
 * [Theme customization](Theme-customization)
 
