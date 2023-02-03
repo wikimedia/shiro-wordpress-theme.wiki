@@ -3,7 +3,7 @@ Welcome to the documentation/wiki for the Wikimedia Foundation's Shiro WordPress
 # Overview
 This repo manages the development code and work for the WordPress theme - known as Shiro - used by the [Wikimedia Foundation website](https://wikimediafoundation.org) as well as the documentation for its usage.
 
-## Basic information
+## Maintenance and development
 Maintenance and development of this theme and the Wikimedia Foundation website are overseen by the Digital Media team within the Foundation's Communications department. See the ["Contacting the team"](Contacting-the-team) page for more information on reaching this team.
 
 ## Primary uses
