@@ -1,6 +1,6 @@
 This is a glossary of terms and acronyms used in Wikimedia Foundation organization websites work:
 
-## Terminology
+# Terminology
 
 ### Block
 Design elements/modules available within the WordPress block editor (aka Guttenberg) for use in designing pages and displaying content on WordPress pages.
