@@ -32,4 +32,6 @@ It was originally forked from the Reaktiv Studios starter theme and [Underscores
 
 # See also
 - ["Wikimedia Foundation website" page on Meta-Wiki](https://meta.wikimedia.org/wiki/Wikimedia_Foundation_website)
-- ["Wikimedia Foundation website" page on Office Wiki](https://office.wikimedia.org/wiki/Communications/Wikimedia_Foundation_website)
+- ["Shiro theme" page on Meta-Wiki](https://meta.wikimedia.org/wiki/Wikimedia_Foundation_website/WordPress_theme)
+- ["Wikimedia Foundation website" private page on Office Wiki](https://office.wikimedia.org/wiki/Communications/Wikimedia_Foundation_website)
+- [Private development documentation](https://github.com/humanmade/Wikimedia/wiki)
