@@ -15,21 +15,21 @@ The Shiro theme is licensed under the [GNU General Public License v2.0](https://
 It was originally forked from the Reaktiv Studios starter theme and [Underscores](https://github.com/Automattic/_s) with quite a few additions.
 
 # Usage
-* [Block editor](Block-editor)
-* * [Available blocks](Block-editor#available-blocks)
-* [Glossary](Glossary)
-* [Installation and initial setup](Installation-and-initial-setup)
-* * [README.md](https://github.com/wikimedia/shiro-wordpress-theme#readme)
-* [Logging in](Logging-in)
-* [Theme customization](Theme-customization)
+- [Block editor](Block-editor)
+   - [Available blocks](Block-editor#available-blocks)
+- [Glossary](Glossary)
+- [Installation and initial setup](Installation-and-initial-setup)
+   - [README.md](https://github.com/wikimedia/shiro-wordpress-theme#readme)
+- [Logging in](Logging-in)
+- [Theme customization](Theme-customization)
 
 # Processes
-* [Contacting the team](Contacting-the-team)
-* * [Submitting requests and ideas](Contacting-the-team#submitting-requests-and-ideas)
-* [Content expectations and guidelines](Content-expectations-and-guidelines)
-* [Design expectations and guidelines](Design-expectations-and-guidelines)
-* [Translations](Translations)
+- [Contacting the team](Contacting-the-team)
+   - [Submitting requests and ideas](Contacting-the-team#submitting-requests-and-ideas)
+- [Content expectations and guidelines](Content-expectations-and-guidelines)
+- [Design expectations and guidelines](Design-expectations-and-guidelines)
+- [Translations](Translations)
 
 # See also
-* ["Wikimedia Foundation website" page on Meta-Wiki](https://meta.wikimedia.org/wiki/Wikimedia_Foundation_website)
-* ["Wikimedia Foundation website" page on Office Wiki](https://office.wikimedia.org/wiki/Communications/Wikimedia_Foundation_website)
+- ["Wikimedia Foundation website" page on Meta-Wiki](https://meta.wikimedia.org/wiki/Wikimedia_Foundation_website)
+- ["Wikimedia Foundation website" page on Office Wiki](https://office.wikimedia.org/wiki/Communications/Wikimedia_Foundation_website)
