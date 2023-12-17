@@ -12,7 +12,7 @@ Designs must be compatible with the [block editor](Block-editor) system and when
 Any new designs should be tested for size and load time considerations ([GTmetrix](https://gtmetrix.com/) is good resource for this) to avoid burdening end-users in places with slower or more expensive internet usage.
 
 ## Avoid media embedding
-Embedding media or other content from non-Wikimedia sites should be avoided whenever possible. Instead, available blocks (such as the built-in [media blocks](Block-editor#media-blocks) should be used instead with the media file uploaded locally to the site using that media file.
+Embedding media or other content from non-Wikimedia sites should be avoided whenever possible. Instead, available blocks (such as the built-in [media blocks](Block-editor#media-blocks)) should be used instead with the media file uploaded locally to the site using that media file.
 
 This is to avoid cross-site security vulnerabilities and/or unintentional sharing of user data with third-party sites.
 
