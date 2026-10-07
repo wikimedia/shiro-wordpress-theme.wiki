@@ -11,6 +11,11 @@ Designs must be compatible with the [block editor](Block-editor) system and when
 ## Consider size and load times
 Any new designs should be tested for size and load time considerations ([GTmetrix](https://gtmetrix.com/) is good resource for this) to avoid burdening end-users in places with slower or more expensive internet usage.
 
+## Meet WCAG AA colour contrast
+Text must meet [WCAG 2.1 level AA](https://www.w3.org/WAI/WCAG21/quickref/#contrast-minimum) contrast against its background: at least 4.5:1 for normal text and 3:1 for large text. This follows the [Wikimedia accessibility guidelines](https://doc.wikimedia.org/codex/latest/style-guide/accessibility.html), which aim for AA across the whole site. AAA (7:1) is not required.
+
+The theme sets text colour from the block's background colour, so editors cannot choose a text colour that fails AA. The `-aaa` palette colours, such as Blue (AAA), are optional stronger versions for designs that want more contrast.
+
 ## Avoid media embedding
 Embedding media or other content from non-Wikimedia sites should be avoided whenever possible. Instead, available blocks (such as the built-in [media blocks](Block-editor#media-blocks)) should be used instead with the media file uploaded locally to the site using that media file.
 
