@@ -8,6 +8,27 @@ There are numerous resources available to support usage of the WordPress Block E
 * [Gutenberg Hub usersite](https://gutenberghub.com)
 * [WPBeginner's guide](https://www.wpbeginner.com/beginners-guide/how-to-use-the-new-wordpress-block-editor/)
 
+# Hide blocks on some devices
+To show a block only on desktop, or only on phones and tablets, hide it on the other devices. This works on any block, including a Group and everything inside it. It needs WordPress 7.1.
+
+1. Select the block.
+2. In the block toolbar, open **Options** (⋮) and choose **Hide**.
+3. In the **Hide block** window, tick **Hide on Desktop**, **Hide on Tablet** or **Hide on Mobile**, then select **Apply**. Leave **Omit from published content** unticked, because it hides the block on every device.
+
+For example, to show a QR code only on desktop, hide its Group on mobile and tablet. To show a block only on phones and tablets, hide it on desktop.
+
+The site switches at the theme's breakpoints:
+
+| Device | Screen width |
+| --- | --- |
+| Mobile | up to 480px |
+| Tablet | 481px to 1199px, including tablets in landscape |
+| Desktop | 1200px and wider |
+
+In the editor, a hidden block has an eye-off icon in the block toolbar and in List View. Use List View to find a hidden block, and choose **Show** in the same menu to make it visible again.
+
+A hidden block is still in the page source. Don't use this to hide private content.
+
 # Available blocks
 
 Below are the blocks already available within the Shiro theme. To request an additional block, please [contact the team](Contacting-the-team).
